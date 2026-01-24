@@ -7,7 +7,7 @@
   "plugins": [
     {
       "name": "ng-explorer",
-      "source": "https://github.com/willmartian/ng-explorer",
+      "source": "willmartian/ng-explorer",
       "description": "Search and explore Angular components, services, directives, and other constructs using Compodoc documentation",
       "version": "0.0.1"
     }
