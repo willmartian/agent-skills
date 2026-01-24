@@ -7,9 +7,11 @@
   "plugins": [
     {
       "name": "ng-explorer",
-      "source": "willmartian/ng-explorer",
-      "description": "Search and explore Angular components, services, directives, and other constructs using Compodoc documentation",
-      "version": "0.0.1"
+      "source": {
+        "source": "github",
+        "repo": "willmartian/ng-explorer"
+      },
+      "description": "Search and explore Angular components, services, directives, and other constructs using Compodoc documentation"
     }
   ]
 }
