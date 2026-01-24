@@ -21,20 +21,7 @@ Search and explore Angular components, services, directives, and other construct
 /plugin install ng-explorer@willmartian-plugins
 ```
 
-**Usage:**
-```bash
-/ng-explorer [query] [--type component|injectable|directive|pipe|module|class] [--verbose] [--exact]
-```
-
 **Repository:** [willmartian/ng-explorer](https://github.com/willmartian/ng-explorer)
-
-## Adding More Plugins
-
-To add a new plugin to this marketplace:
-
-1. Create your plugin repository with `.claude-plugin/plugin.json`
-2. Add it to `.claude-plugin/marketplace.json` in this repository
-3. Commit and push the changes
 
 ## License
 
