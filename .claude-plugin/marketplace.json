@@ -8,8 +8,8 @@
     {
       "name": "ng-explorer",
       "source": {
-        "source": "github",
-        "repo": "willmartian/ng-explorer"
+        "source": "git",
+        "url": "https://github.com/willmartian/ng-explorer.git"
       },
       "description": "Search and explore Angular components, services, directives, and other constructs using Compodoc documentation"
     }
