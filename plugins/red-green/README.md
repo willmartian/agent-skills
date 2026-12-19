@@ -56,6 +56,6 @@ If the file is missing, `/red-green:build` writes it with you first. See
 ## Install
 
 ```
-/plugin marketplace add willmartian/claude-plugins
+/plugin marketplace add willmartian/agent-skills
 /plugin install red-green@willmartian
 ```

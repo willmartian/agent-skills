@@ -6,8 +6,8 @@
     "name": "Will Martin",
     "url": "https://github.com/willmartian"
   },
-  "homepage": "https://github.com/willmartian/claude-plugins/tree/main/plugins/red-green",
-  "repository": "https://github.com/willmartian/claude-plugins",
+  "homepage": "https://github.com/willmartian/agent-skills/tree/main/plugins/red-green",
+  "repository": "https://github.com/willmartian/agent-skills",
   "license": "MIT",
   "keywords": ["bdd", "tdd", "gherkin", "cucumber", "red-green"]
 }
