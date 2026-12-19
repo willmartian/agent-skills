@@ -1,28 +1,35 @@
-# Will Martin's Claude Code Plugins
+# Claude Code plugins
 
-A marketplace of Claude Code plugins by Will Martin.
+A [Claude Code](https://claude.com/claude-code) plugin marketplace by Will
+Martin.
 
-## Installation
-
-Add this marketplace to your Claude Code installation:
-
-```bash
+```
 /plugin marketplace add willmartian/claude-plugins
 ```
 
-## Available Plugins
+## Plugins
 
-### ng-explorer
+### [red-green](plugins/red-green)
 
-Search and explore Angular components, services, directives, and other constructs using Compodoc documentation.
+Build one behaviour at a time through five reviewed steps: discuss it, write
+Gherkin scenarios, stub the public API, write failing tests, then implement
+without touching any of them. Language-agnostic; progress lives in the Git
+staging area, so a build survives a cleared context.
 
-**Install:**
-```bash
-/plugin install ng-explorer@willmartian-plugins
+```
+/plugin install red-green@willmartian
 ```
 
-**Repository:** [willmartian/ng-explorer](https://github.com/willmartian/ng-explorer)
+### [ng-explorer](https://github.com/willmartian/ng-explorer)
+
+Search and explore Angular components, services, directives, and other
+constructs using Compodoc documentation.
+
+```
+/plugin install ng-explorer@willmartian
+```
 
 ## License
 
-Individual plugins may have their own licenses. See each plugin's repository for details.
+Plugins in this repository are [MIT](LICENSE) licensed. Plugins hosted
+elsewhere, like ng-explorer, carry their own licenses.

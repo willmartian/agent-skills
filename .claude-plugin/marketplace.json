@@ -4,7 +4,15 @@
     "name": "Will Martin",
     "url": "https://github.com/willmartian"
   },
+  "metadata": {
+    "description": "Claude Code plugins by Will Martin."
+  },
   "plugins": [
+    {
+      "name": "red-green",
+      "source": "./plugins/red-green",
+      "description": "Build one behaviour through reviewed steps: Gherkin feature files, a stubbed public API, failing tests, then an implementation that may change none of them."
+    },
     {
       "name": "ng-explorer",
       "source": {

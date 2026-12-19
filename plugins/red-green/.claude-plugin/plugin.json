@@ -1,0 +1,13 @@
+{
+  "name": "red-green",
+  "version": "0.2.0",
+  "description": "Build one behaviour through reviewed steps: Gherkin feature files, a stubbed public API, failing tests, then an implementation that may change none of them.",
+  "author": {
+    "name": "Will Martin",
+    "url": "https://github.com/willmartian"
+  },
+  "homepage": "https://github.com/willmartian/claude-plugins/tree/main/plugins/red-green",
+  "repository": "https://github.com/willmartian/claude-plugins",
+  "license": "MIT",
+  "keywords": ["bdd", "tdd", "gherkin", "cucumber", "red-green"]
+}
