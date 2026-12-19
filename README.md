@@ -1,7 +1,7 @@
 # Agent skills
 
-Skills for coding agents by Will Martin. They're currently packaged as a
-[Claude Code](https://claude.com/claude-code) plugin marketplace:
+Agent skills by Will Martin, as a [Claude Code](https://claude.com/claude-code)
+plugin marketplace.
 
 ```
 /plugin marketplace add willmartian/agent-skills
