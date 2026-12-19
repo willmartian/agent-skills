@@ -28,8 +28,3 @@ constructs using Compodoc documentation.
 ```
 /plugin install ng-explorer@willmartian
 ```
-
-## License
-
-Plugins in this repository are [MIT](LICENSE) licensed. Plugins hosted
-elsewhere, like ng-explorer, carry their own licenses.
